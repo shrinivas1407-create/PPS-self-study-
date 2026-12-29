@@ -14,7 +14,7 @@ Branch / Department: ALML / First Year (Division F)
 
 Academic Year: 2026-2027
 
-GitHub: https://github.com/GaneshO77/PPS-self-study-
+GitHub: https://github.com/shrinivas1407-create/PPS-self-study-
 📁 Repository Structure
 assignment1_a.c - Syntax error fix (missing ; and &)
 assignment1_b.c - Logical error fix (= vs >=)
